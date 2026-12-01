@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="uΣ">
+  <defs>
+    <clipPath id="iosMask">
+      <rect x="0" y="0" width="1024" height="1024" rx="228" ry="228"/>
+    </clipPath>
+    <linearGradient id="bg" x1="16%" y1="6%" x2="88%" y2="96%">
+      <stop offset="0%" stop-color="#16374A"/>
+      <stop offset="48%" stop-color="#0B2030"/>
+      <stop offset="100%" stop-color="#050F16"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx="30%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#4A8FA0" stop-opacity="0.36"/>
+      <stop offset="50%" stop-color="#1C4556" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glyph" x1="50%" y1="15%" x2="50%" y2="90%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D7F5EF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1AA896"/>
+      <stop offset="100%" stop-color="#5EEAD4"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#iosMask)">
+    <rect width="1024" height="1024" fill="url(#bg)"/>
+    <rect width="1024" height="1024" fill="url(#sheen)"/>
+
+    <!-- quiet flow hint -->
+    <g fill="none" stroke="#2EC4B6" stroke-opacity="0.09" stroke-width="16" stroke-linecap="round">
+      <path d="M-60 700 C 210 575, 430 835, 710 670 S 1120 540, 1120 540"/>
+      <path d="M-60 772 C 230 650, 460 900, 740 742 S 1140 610, 1140 610"/>
+    </g>
+
+    <!--
+      Geometric monogram: lowercase u + Σ
+      Σ constructed with M-like diagonal logic (accumulate / totalizer)
+    -->
+    <g fill="url(#glyph)" transform="translate(512 505)">
+      <!-- lowercase u -->
+      <path d="
+        M -248 -132
+        C -248 -150 -234 -162 -216 -162
+        C -198 -162 -184 -150 -184 -132
+        L -184 48
+        C -184 108 -140 148 -84 148
+        C -28 148 16 108 16 48
+        L 16 -132
+        C 16 -150 30 -162 48 -162
+        C 66 -162 80 -150 80 -132
+        L 80 56
+        C 80 148 8 220 -84 220
+        C -176 220 -248 148 -248 56
+        Z
+      "/>
+
+      <!-- Σ (summation), echoing a rotated M silhouette -->
+      <path d="
+        M 118 -168
+        L 292 -168
+        C 308 -168 318 -156 318 -142
+        C 318 -128 308 -116 292 -116
+        L 198 -116
+        L 292 8
+        L 198 132
+        L 292 132
+        C 308 132 318 144 318 158
+        C 318 172 308 184 292 184
+        L 118 184
+        C 102 184 92 172 92 156
+        L 92 132
+        C 92 120 98 110 108 102
+        L 198 8
+        L 108 -86
+        C 98 -94 92 -104 92 -116
+        L 92 -142
+        C 92 -158 102 -168 118 -168
+        Z
+      "/>
+    </g>
+
+    <!-- accumulation baseline -->
+    <rect x="302" y="742" width="420" height="14" rx="7" fill="url(#accent)"/>
+  </g>
+</svg>

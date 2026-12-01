@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>uΣ — iOS icon preview</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #141c2b;
+      --text: #e8eef5;
+      --muted: #8b9bb0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background:
+        radial-gradient(1000px 500px at 50% -10%, #1a3348 0%, transparent 60%),
+        var(--bg);
+      color: var(--text);
+    }
+    .wrap {
+      width: min(920px, 92vw);
+      padding: 40px 28px 56px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      font-size: 1.35rem;
+    }
+    p {
+      margin: 0 0 36px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .row {
+      display: flex;
+      gap: 36px;
+      justify-content: center;
+      align-items: end;
+      flex-wrap: wrap;
+    }
+    .item { display: grid; gap: 14px; justify-items: center; }
+    .label { font-size: 0.8rem; color: var(--muted); }
+    .icon {
+      width: 180px;
+      height: 180px;
+      border-radius: 40px;
+      overflow: hidden;
+      box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.45),
+        0 2px 0 rgba(255, 255, 255, 0.04) inset;
+      background: #050f16;
+    }
+    .icon.sm { width: 96px; height: 96px; border-radius: 22px; }
+    .icon.xs { width: 60px; height: 60px; border-radius: 14px; }
+    .icon img, .icon object {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .home {
+      margin-top: 48px;
+      display: inline-flex;
+      gap: 18px;
+      align-items: end;
+      padding: 22px 26px 18px;
+      border-radius: 28px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>uΣ · 微积</h1>
+    <p>iPhone 圆角方形徽标预览 · UACCUM</p>
+    <div class="row">
+      <div class="item">
+        <div class="icon">
+          <img src="./uaccum-ios-icon.jpg" alt="uΣ app icon raster" />
+        </div>
+        <div class="label">渲染预览 180</div>
+      </div>
+      <div class="item">
+        <div class="icon">
+          <object data="./uaccum-icon.svg" type="image/svg+xml" aria-label="uΣ vector icon"></object>
+        </div>
+        <div class="label">矢量 SVG 180</div>
+      </div>
+    </div>
+    <div class="home">
+      <div class="item">
+        <div class="icon sm">
+          <img src="./uaccum-ios-icon.jpg" alt="" />
+        </div>
+        <div class="label">主屏 96</div>
+      </div>
+      <div class="item">
+        <div class="icon xs">
+          <img src="./uaccum-ios-icon.jpg" alt="" />
+        </div>
+        <div class="label">小尺寸 60</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
