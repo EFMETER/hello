@@ -27,60 +27,62 @@
     <rect width="1024" height="1024" fill="url(#bg)"/>
     <rect width="1024" height="1024" fill="url(#sheen)"/>
 
-    <!-- quiet flow hint -->
     <g fill="none" stroke="#2EC4B6" stroke-opacity="0.09" stroke-width="16" stroke-linecap="round">
       <path d="M-60 700 C 210 575, 430 835, 710 670 S 1120 540, 1120 540"/>
       <path d="M-60 772 C 230 650, 460 900, 740 742 S 1140 610, 1140 610"/>
     </g>
 
     <!--
-      Geometric monogram: lowercase u + Σ
-      Σ constructed with M-like diagonal logic (accumulate / totalizer)
+      Prefix u (~48% mass) + hero Σ
+      u sits as a light modifier; Σ owns the mark
     -->
-    <g fill="url(#glyph)" transform="translate(512 505)">
-      <!-- lowercase u -->
-      <path d="
-        M -248 -132
-        C -248 -150 -234 -162 -216 -162
-        C -198 -162 -184 -150 -184 -132
-        L -184 48
-        C -184 108 -140 148 -84 148
-        C -28 148 16 108 16 48
-        L 16 -132
-        C 16 -150 30 -162 48 -162
-        C 66 -162 80 -150 80 -132
-        L 80 56
-        C 80 148 8 220 -84 220
-        C -176 220 -248 148 -248 56
-        Z
-      "/>
+    <g fill="url(#glyph)" transform="translate(500 498)">
+      <!-- compact u -->
+      <g transform="translate(-220 55) scale(0.48)">
+        <path d="
+          M -248 -132
+          C -248 -150 -234 -162 -216 -162
+          C -198 -162 -184 -150 -184 -132
+          L -184 48
+          C -184 108 -140 148 -84 148
+          C -28 148 16 108 16 48
+          L 16 -132
+          C 16 -150 30 -162 48 -162
+          C 66 -162 80 -150 80 -132
+          L 80 56
+          C 80 148 8 220 -84 220
+          C -176 220 -248 148 -248 56
+          Z
+        "/>
+      </g>
 
-      <!-- Σ (summation), echoing a rotated M silhouette -->
-      <path d="
-        M 118 -168
-        L 292 -168
-        C 308 -168 318 -156 318 -142
-        C 318 -128 308 -116 292 -116
-        L 198 -116
-        L 292 8
-        L 198 132
-        L 292 132
-        C 308 132 318 144 318 158
-        C 318 172 308 184 292 184
-        L 118 184
-        C 102 184 92 172 92 156
-        L 92 132
-        C 92 120 98 110 108 102
-        L 198 8
-        L 108 -86
-        C 98 -94 92 -104 92 -116
-        L 92 -142
-        C 92 -158 102 -168 118 -168
-        Z
-      "/>
+      <!-- hero Σ -->
+      <g transform="translate(10 0) scale(1.22)">
+        <path d="
+          M 40 -176
+          L 268 -176
+          C 286 -176 298 -162 298 -146
+          C 298 -130 286 -116 268 -116
+          L 156 -116
+          L 248 8
+          L 156 132
+          L 268 132
+          C 286 132 298 146 298 162
+          C 298 178 286 192 268 192
+          L 40 192
+          C 22 192 10 178 10 160
+          L 10 134
+          C 10 120 18 108 30 98
+          L 148 8
+          L 30 -82
+          C 18 -92 10 -104 10 -118
+          L 10 -146
+          C 10 -164 22 -176 40 -176
+          Z
+        "/>
+      </g>
     </g>
 
-    <!-- accumulation baseline -->
-    <rect x="302" y="742" width="420" height="14" rx="7" fill="url(#accent)"/>
+    <rect x="340" y="752" width="344" height="12" rx="6" fill="url(#accent)"/>
   </g>
 </svg>
